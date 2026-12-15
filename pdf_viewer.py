@@ -244,7 +244,7 @@ def generate_pdf_viewer_html(
     mark.pdf-highlight {{
       background-color: #FEF08A !important;
       color: #0F172A !important;
-      border-bottom: 2.5px solid #D31418 !important;
+      border-bottom: 2.5px solid #E3173E !important;
       border-radius: 2px !important;
       padding: 2px 1px !important;
       font-weight: 600 !important;
@@ -255,7 +255,7 @@ def generate_pdf_viewer_html(
       margin-top: 40px; display: flex; align-items: center; gap: 10px;
     }}
     .spinner-dot {{
-      width: 18px; height: 18px; border: 2.5px solid #D31418;
+      width: 18px; height: 18px; border: 2.5px solid #E3173E;
       border-top-color: transparent; border-radius: 50%;
       animation: spin 0.8s linear infinite;
     }}
